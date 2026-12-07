@@ -1,0 +1,3 @@
+import Link from 'next/link'
+import { AppHeader } from '@/components/app-header'
+export default function AccessPage() { return <><AppHeader/><main className="mx-auto max-w-2xl px-4 py-20"><p className="text-sm font-semibold uppercase tracking-widest text-primary">El Hato · Vista previa</p><h1 className="mt-3 font-display text-4xl font-bold">Explora el panel</h1><p className="mt-4 leading-relaxed text-muted-foreground">Esta versión es una demostración pública sin inicio de sesión ni almacenamiento. No introduzcas contraseñas ni datos reales.</p><Link href="/admin" className="mt-8 inline-flex rounded-full bg-foreground px-6 py-3 font-semibold text-background">Abrir panel de demostración →</Link></main></> }
